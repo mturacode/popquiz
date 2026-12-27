@@ -1,0 +1,13 @@
+{
+  "name": "popquiz",
+  "version": "0.1.0",
+  "description": "Three questions about the code you are about to ship. Answers come from the code, not from a model.",
+  "type": "module",
+  "bin": { "popquiz": "bin/popquiz.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["code-review", "git-hooks", "ai-agents", "claude-code", "pull-requests", "cli"],
+  "repository": { "type": "git", "url": "git+https://github.com/mturacode/popquiz.git" },
+  "license": "MIT"
+}
